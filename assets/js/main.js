@@ -1,9 +1,9 @@
 const translations = {
   en: {
-    title: "Tornado Studio — Mobile Apps",
-    description: "Tornado Studio builds simple, useful mobile apps. Timber Volume Calculator is available on Google Play.",
+    title: "Tornado Apps Studio — Mobile Apps",
+    description: "Tornado Apps Studio builds simple, useful mobile apps. Timber Volume Calculator is available on Google Play.",
     heroTitle: "Simple apps<br>for <span>everyday tasks</span>",
-    heroText: "Tornado Studio builds handy mobile apps that help you calculate, plan and get work done quickly — without unnecessary complexity.",
+    heroText: "Tornado Apps Studio builds handy mobile apps that help you calculate, plan and get work done quickly — without unnecessary complexity.",
     heroBtn: "Our apps",
     appsTitle: "Our apps",
     appName: "Timber Volume Calculator",
@@ -15,10 +15,10 @@ const translations = {
     rights: "All rights reserved."
   },
   uk: {
-    title: "Tornado Studio — мобільні застосунки",
-    description: "Tornado Studio створює прості та корисні мобільні застосунки. Калькулятор обʼєму дерева — у Google Play.",
+    title: "Tornado Apps Studio — мобільні застосунки",
+    description: "Tornado Apps Studio створює прості та корисні мобільні застосунки. Калькулятор обʼєму дерева — у Google Play.",
     heroTitle: "Прості застосунки<br>для <span>щоденних задач</span>",
-    heroText: "Tornado Studio створює зручні мобільні застосунки, які допомагають швидко рахувати, планувати й працювати без зайвих складнощів.",
+    heroText: "Tornado Apps Studio створює зручні мобільні застосунки, які допомагають швидко рахувати, планувати й працювати без зайвих складнощів.",
     heroBtn: "Наші застосунки",
     appsTitle: "Наші застосунки",
     appName: "Калькулятор обʼєму дерева",
